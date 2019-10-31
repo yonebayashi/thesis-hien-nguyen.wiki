@@ -13,6 +13,6 @@ I pushed the code in this [notebook](https://colab.research.google.com/drive/1YM
 
 For next time:
 - Replicate this [paper](https://paperswithcode.com/paper/transformers-without-tears-improving-the).
-- Training can now be done on Mark's machine via ssh. Refer to this workflow.
+- Training can now be done on Mark's machine via ssh. Refer to this [workflow](https://github.com/yonebayashi/thesis-hien-nguyen/wiki/Workflow).
 
 ## Week 2
