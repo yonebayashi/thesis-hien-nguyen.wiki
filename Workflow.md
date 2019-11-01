@@ -1,6 +1,6 @@
 Login:
 
-- `ssh nguyehi@[machine_id]`
+- `ssh nguyehi@134.10.103.248`
 - `screen`
 
 Logout:
