@@ -11,3 +11,9 @@ Logout:
 Relogin:
 
 - `screen -R` to reattach screen
+
+### To kill a session:
+`screen -S [session_id] -X quit`
+
+### To start a new session:
+`screen -S [session_name]`
