@@ -16,3 +16,14 @@ For next time:
 - Training can now be done on Mark's machine via ssh. Refer to this [workflow](https://github.com/yonebayashi/thesis-hien-nguyen/wiki/Workflow).
 
 ## Week 2
+
+Prepare the dataset 
+
+```
+wget https://github.com/yonebayashi/thesis-hien-nguyen/blob/master/prepare-iwslt15.sh
+```
+
+```
+fairseq-preprocess -s en -t vi --trainpref $ TEXT/train --validpref $TEXT/tst2012 --testpref $TEXT/tst2013 --thresholdsrc 5 --thresholdtgt 5
+--destdir data-bin/iwslt15.tokenized.en-vi
+```
