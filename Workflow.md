@@ -13,9 +13,6 @@ Relogin:
 
 - `screen -R` to reattach screen
 
-### To begin training
-`python3 main.py --mode train --data-dir ./data --dump-dir ./dump --pairs en2vi --config en2vi`
-
 ### To kill a session:
 `screen -S [session_id] -X quit`
 
