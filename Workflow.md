@@ -18,3 +18,6 @@ Relogin:
 
 ### To start a new session:
 `screen -S [session_name]`
+
+### Transfer files
+`scp [local dir] [remote dir]`
