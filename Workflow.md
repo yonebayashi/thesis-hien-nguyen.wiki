@@ -2,7 +2,7 @@
 Login:
 
 - `ssh nguyehi@134.10.103.248`
-- `screen`
+- `screen` to start a new screen
 
 Logout:
 
