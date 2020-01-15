@@ -20,5 +20,6 @@ Relogin:
 `screen -S [session_name]`
 
 ### Transfer files
-`scp [local dir] [remote dir]`
+```scp [local dir] [remote dir]```
+
 e.g. `scp prepare-iwslt15.sh nguyehi@134.10.103.248:~/fairseq/prepare-iwslt15.sh`
